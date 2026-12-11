@@ -1,9 +1,9 @@
 {
- "version": "ea9cdeedbb9f7a00",
+ "version": "e4200c2a438a4d58",
  "group": "ВИП-408",
- "source_url": "https://volpi.ru/web/files/timetable/timetable_fei/4_kurs_28102026133717.pdf",
- "source_updated": "2026-10-28 13:37",
- "updated_at": "2026-11-08T20:18:35+03:00",
+ "source_url": "https://volpi.ru/web/files/timetable/timetable_fei/4_kurs_10122026150041.pdf",
+ "source_updated": "2026-12-10 15:00",
+ "updated_at": "2026-12-11T06:36:53+03:00",
  "week_by_date": {
   "2026-09-01": 1,
   "2026-09-02": 1,
@@ -1582,7 +1582,7 @@
    "teacher": "Рыбанов",
    "room": "1-306",
    "type": "lab",
-   "changed": true,
+   "changed": false,
    "note": "с 11:20 23.10 за 19.11"
   },
   {
@@ -1595,7 +1595,7 @@
    "teacher": "Рыбанов",
    "room": "1-306",
    "type": "lab",
-   "changed": true,
+   "changed": false,
    "note": "с 11:20 23.10 за 19.11"
   },
   {
@@ -1647,7 +1647,7 @@
    "teacher": "Абрамова",
    "room": "1-306",
    "type": "lecture",
-   "changed": true,
+   "changed": false,
    "note": "27.10 за 23.10"
   },
   {
@@ -1660,7 +1660,7 @@
    "teacher": "Абрамова",
    "room": "1-306",
    "type": "practice",
-   "changed": true,
+   "changed": false,
    "note": "27.10 за 23.10"
   },
   {
@@ -1764,7 +1764,7 @@
    "teacher": "Рыбанов",
    "room": "1-302",
    "type": "practice",
-   "changed": true,
+   "changed": false,
    "note": "29.10 за 20.11"
   },
   {
